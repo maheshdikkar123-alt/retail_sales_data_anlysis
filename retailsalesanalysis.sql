@@ -1,0 +1,10 @@
+ SELECT * FROM sales LIMIT 10;
+-- SELECT SUM(Sales) as total_revenue FROM sales;
+-- SELECT Region,SUM(Profit) as highest_profit FROM sales GROUP BY Region ORDER BY SUM(Profit) DESC LIMIT 1;
+-- SELECT Category,SUM(Sales) as highest_sales FROM sales GROUP BY Category ORDER BY SUM(Sales) DESC LIMIT 1;
+-- SELECT `Sub-Category`,SUM(Profit) as lowest_profit FROM sales GROUP by `Sub-Category` ORDER BY SUM(Profit) ASC LIMIT 1;
+-- SELECT AVG(Sales) as avg_sales FROM sales;
+-- SELECT State, SUM(Sales) as highest_sales FROM sales GROUP by State ORDER BY SUM(Sales) DESC LIMIT 1;
+-- SELECT `Sub-Category`, AVG(Profit) as highest_avg_profit FROM sales GROUP BY `Sub-Category` ORDER BY SUM(Profit) DESC ;
+-- SELECT Region, SUM(Quantity) as highest_sold FROM sales GROUP BY Region ORDER BY SUM(Quantity) DESC;
+-- SELECT Segment, SUM(Sales) as highest_sold FROM sales GROUP BY Segment ORDER BY SUM(Sales) DESC;
